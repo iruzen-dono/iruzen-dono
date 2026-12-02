@@ -18,6 +18,7 @@ I design and operate SaaS products end to end — database, API, UI, billing —
 | [**memory-vault**](https://github.com/iruzen-dono/memory-vault) | Sessions disappear into chat history. Packs them into portable `.hermes-memory` context packs. | `pip install hermes-memory-vault` |
 | [**hermes-plugin-gen**](https://github.com/iruzen-dono/hermes-plugin-gen) | Writing a Hermes Agent plugin by hand. Generates a working scaffold from a description. | — |
 | [**workless**](https://github.com/iruzen-dono/workless) | Workflow automation you can self-host — a Zapier/Make alternative with a real execution engine. | — |
+| [**deckhand**](https://github.com/iruzen-dono/deckhand) | Slides for coding agents: editorial HTML layouts in, PDF and PNG out, one CSS file, zero dependencies. | [demo](https://iruzen-dono.github.io/deckhand/) |
 | [**portfolio-terminal**](https://github.com/iruzen-dono/portfolio-terminal) | A portfolio that is not a dashboard template — 30+ commands, virtual filesystem, fr/en. | [live](https://portfolio-terminal-lake.vercel.app) |
 
 ### SaaS built
@@ -36,7 +37,7 @@ Three of them live in private repos — no links on purpose rather than dead one
 
 ### Open source
 
-55 pull requests, **21 merged in 9 of 19** external repositories (7 hermes-browser-extension, 5 neo.mjs, 3 dreamcoder, 1 each Medusa / NVIDIA / Meta Prophet / KeycePass) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
+57 pull requests to **19 external repositories, 21 merged in 9** (7 hermes-browser-extension, 5 neo.mjs, 3 dreamcoder, 1 each Medusa / NVIDIA / Meta Prophet / KeycePass) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
 
 | Repository | Contributions |
 | :--- | :--- |
@@ -45,10 +46,10 @@ Three of them live in private repos — no links on purpose rather than dead one
 | [**hermes-browser-extension**](https://github.com/abundantbeing/hermes-browser-extension/pulls?q=is%3Apr+author%3Airuzen-dono) | 7 **merged** — multi-tab context picker, slash commands, DOM chip states, ESLint/Prettier, subagent results, model picker |
 | [**meta/prophet**](https://github.com/facebook/prophet/pull/2784) | `#2784` **merged** — a `cmdstanpy` floor so Windows source builds stop fetching a retired Rtools URL |
 | [**keisary/KeycePass**](https://github.com/keisary/KeycePass/pull/1) | `#1` **merged** — password manager fix |
-| [**FlowiseAI/Flowise**](https://github.com/FlowiseAI/Flowise/pulls?q=is%3Apr+author%3Airuzen-dono) | 5 opened — Docker tag pinning, variable names in `overrideConfig`, RediSearch escaping, duplicate chatflow on rapid save |
-| [**NVIDIA/auto-ontology**](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3Airuzen-dono) · [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Airuzen-dono) | open — non-ASCII and delimiter-aware date parsing, a lint gate that unblocks every contributor, plus three OpenTelemetry instrumentations in **openllmetry** |
+| [**NVIDIA/auto-ontology**](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3Airuzen-dono) | 2 open — dotted and East Asian year-first dates, synonym tokenisation that keeps whole-word boundaries in any script |
+| [**traceloop/openllmetry**](https://github.com/traceloop/openllmetry/pulls?q=is%3Apr+author%3Airuzen-dono) · [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Airuzen-dono) | open — 3 in openllmetry (per-stream Cohere defaults, provider version bounds, Weaviate `fetch_object_by_id`), 2 in kana-dojo (a render-phase ref write, an object deduplicator) |
 
-Also PRs in **directus**, **saleor**, **posthog**, **dify**.
+Also PRs in **docling**, **dreamcoder** and **awesome-context-engineering**.
 
 ---
 
