@@ -37,7 +37,9 @@ Three of them live in private repos — no links on purpose rather than dead one
 
 ### Open source
 
+<!-- oss-counts:start -->
 57 pull requests to **19 external repositories, 21 merged in 9** (7 hermes-browser-extension, 5 neo.mjs, 3 dreamcoder, 1 each Medusa / NVIDIA / Meta Prophet / KeycePass) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
+<!-- oss-counts:end -->
 
 | Repository | Contributions |
 | :--- | :--- |

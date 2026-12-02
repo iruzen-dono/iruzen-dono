@@ -27,6 +27,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from collections import Counter
 from xml.sax.saxutils import escape
 
 USER = os.environ.get("GH_USER", "iruzen-dono")
@@ -217,6 +218,9 @@ def collect() -> dict:
       externalRepos: search(query: "author:USERNAME type:pr -user:USERNAME", type: ISSUE, first: 100) {
         nodes { ... on PullRequest { repository { nameWithOwner } } }
       }
+      mergedExternalRepos: search(query: "author:USERNAME type:pr is:merged -user:USERNAME", type: ISSUE, first: 100) {
+        nodes { ... on PullRequest { repository { nameWithOwner } } }
+      }
     }
     """.replace("USERNAME", USER)
 
@@ -243,6 +247,16 @@ def collect() -> dict:
                        for node in data["externalRepos"]["nodes"]
                        if node and node.get("repository")})
 
+    merged_nodes = [node for node in data["mergedExternalRepos"]["nodes"]
+                    if node and node.get("repository")]
+    merged_upstream = sorted({node["repository"]["nameWithOwner"]
+                              for node in merged_nodes})
+    merged_by_repo = Counter(node["repository"]["nameWithOwner"]
+                             for node in merged_nodes)
+    if len(merged_nodes) == 100:
+        log("  ! merged external PR list hit the 100-node cap; the per-repo split "
+            "may be truncated")
+
     cal = user["contributionsCollection"]
     days = [d for week in cal["contributionCalendar"]["weeks"]
             for d in week["contributionDays"]]
@@ -268,6 +282,8 @@ def collect() -> dict:
         "external_prs": data["externalPrs"]["issueCount"],
         "external_open": data["externalOpen"]["issueCount"],
         "upstream_repos": upstream,
+        "merged_upstream_repos": merged_upstream,
+        "merged_by_repo": merged_by_repo,
         "downloads": dl["downloads"],
         "per_package": dl["per_package"],
         "languages": languages,
@@ -698,6 +714,77 @@ def signals_svg(d: dict) -> str:
 
 # ---------------------------------------------------------------- main
 
+OSS_START = "<!-- oss-counts:start -->"
+OSS_END = "<!-- oss-counts:end -->"
+
+# Repository → the name the README shows. Display labels only: every count comes
+# from the API. An unknown repository falls back to its bare name.
+DISPLAY_NAME = {
+    "abundantbeing/hermes-browser-extension": "hermes-browser-extension",
+    "neomjs/neo": "neo.mjs",
+    "GoDiao/dreamcoder": "dreamcoder",
+    "medusajs/medusa": "Medusa",
+    "NVIDIA/auto-ontology": "NVIDIA",
+    "meta/prophet": "Meta Prophet",
+    "keisary/KeycePass": "KeycePass",
+    "docling-project/docling": "docling",
+    "traceloop/openllmetry": "openllmetry",
+    "lingdojo/kana-dojo": "kana-dojo",
+    "FlowiseAI/Flowise": "Flowise",
+    "directus/directus": "Directus",
+}
+
+
+def display_name(full: str) -> str:
+    return DISPLAY_NAME.get(full, full.split("/")[-1])
+
+
+def oss_block(d: dict) -> str:
+    """The open-source paragraph, generated from the same numbers as the cards.
+
+    Only counts external PRs: those all live in public repositories, so the
+    figure a visitor reads is the figure the public API reports.
+    """
+    by_repo = sorted(d["merged_by_repo"].items(),
+                     key=lambda kv: (-kv[1], display_name(kv[0]).lower()))
+    many = ", ".join(f"{count} {display_name(name)}"
+                     for name, count in by_repo if count > 1)
+    singles = [display_name(name) for name, count in by_repo if count == 1]
+    if singles:
+        one_each = "1 each " + " / ".join(singles)
+        detail = f"{many}, {one_each}" if many else one_each
+    else:
+        detail = many
+    scope = (f"({detail}) " if detail else "")
+    return (f"{d['external_prs']} pull requests to "
+            f"**{len(d['upstream_repos'])} external repositories, "
+            f"{d['merged_external']} merged in "
+            f"{len(d['merged_upstream_repos'])}** {scope}— targeted fixes in "
+            f"codebases I had no prior familiarity with: read the file, find "
+            f"the actual cause, send the smallest patch that holds.")
+
+
+def rewrite_counts(d: dict) -> bool:
+    """Replace the paragraph between the two markers with the live figures."""
+    if not README.exists():
+        return False
+    if not d["external_prs"] or not d["merged_external"]:
+        log("  ! open-source counts came back empty, leaving the README untouched")
+        return False
+    text = original = README.read_text(encoding="utf-8")
+    pattern = re.compile(
+        rf"({re.escape(OSS_START)})(.*?)({re.escape(OSS_END)})", re.S)
+    if not pattern.search(text):
+        log(f"  ! no {OSS_START} / {OSS_END} marker pair in README.md")
+        return False
+    text = pattern.sub(
+        lambda m: f"{m.group(1)}\n{oss_block(d)}\n{m.group(3)}", text, count=1)
+    if text != original:
+        README.write_text(text, encoding="utf-8", newline="\n")
+        return True
+    return False
+
+
 def bump_cache_buster(version: str) -> bool:
     if not README.exists():
         return False
@@ -705,7 +792,7 @@ def bump_cache_buster(version: str) -> bool:
     for name in ("header", "stats", "activity", "heatmap", "signals"):
         text = re.sub(rf"(assets/{name}\.svg)(\?v=[^\")\s]*)?", rf"\1?v={version}", text)
     if text != original:
-        README.write_text(text, encoding="utf-8")
+        README.write_text(text, encoding="utf-8", newline="\n")
         return True
     return False
 
@@ -742,8 +829,10 @@ def main() -> int:
 
     version = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
     bumped = bump_cache_buster(version)
+    counted = rewrite_counts(data)
     log(f"wrote {', '.join(written) or 'nothing'}; cache buster {version} "
-        f"{'applied' if bumped else 'unchanged'}")
+        f"{'applied' if bumped else 'unchanged'}; "
+        f"open-source counts {'updated' if counted else 'unchanged'}")
     print(f"SUMMARY {data['contributions']} contributions | {data['commits']} commits "
           f"| {data['merged']} merged ({data['merged_external']} upstream of "
           f"{data['external_prs']} external PRs) | {data['repo_count']} repos | "
