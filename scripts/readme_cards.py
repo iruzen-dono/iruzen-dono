@@ -742,6 +742,8 @@ OSS_END = "<!-- oss-counts:end -->"
 DISPLAY_NAME = {
     "abundantbeing/hermes-browser-extension": "hermes-browser-extension",
     "neomjs/neo": "neo.mjs",
+    "neomjs/neo-agent-brain": "neo.mjs (agent-brain)",
+    "neomjs/neo-agent-institution": "neo.mjs (institution)",
     "GoDiao/dreamcoder": "dreamcoder",
     "medusajs/medusa": "Medusa",
     "NVIDIA/auto-ontology": "NVIDIA",
