@@ -2,7 +2,7 @@
 <rect x="0.5" y="0.5" width="859" height="299" rx="10" fill="#0d1117" stroke="#232c38"/>
 <rect x="0.5" y="0.5" width="3" height="299" rx="1.5" fill="#2f81f7"/>
 <text x="30" y="30" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" font-weight="600" letter-spacing="1.6">WHEN I COMMIT</text>
-<text x="452" y="30" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">386 commits</text>
+<text x="452" y="30" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">388 commits</text>
 <text x="52" y="63" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#59636e" text-anchor="end">mon</text>
 <rect x="62" y="52" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.39" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.3s" fill="freeze"/></rect>
 <rect x="78" y="52" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.39" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.3s" fill="freeze"/></rect>
@@ -74,7 +74,7 @@
 <rect x="334" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.60" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.22s" dur="0.3s" fill="freeze"/></rect>
 <rect x="350" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.96" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
 <rect x="366" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.71" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
-<rect x="382" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.66" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
+<rect x="382" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.76" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
 <rect x="398" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.47" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
 <rect x="414" y="84" width="14" height="14" rx="2" fill="#2f81f7" fill-opacity="0.71" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
 <rect x="430" y="84" width="14" height="14" rx="2" fill="#141b24" fill-opacity="1.00" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.23s" dur="0.3s" fill="freeze"/></rect>
