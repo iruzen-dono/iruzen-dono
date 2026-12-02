@@ -80,13 +80,33 @@ def fetch(url: str, *, headers=None, data=None, method="GET", timeout=30) -> str
         return resp.read().decode("utf-8")
 
 
-def gh_graphql(query: str) -> dict:
+def gh_graphql(query: str, attempts: int = 3) -> dict:
+    """Query the GraphQL API, retrying transient 5xx and timeouts.
+
+    GitHub answers 502/503 on the GraphQL endpoint often enough that a single
+    attempt turns the whole daily refresh red for no reason.
+    """
     if not TOKEN:
         raise RuntimeError("GITHUB_TOKEN is not set")
     body = json.dumps({"query": query}).encode()
-    raw = fetch("https://api.github.com/graphql", data=body, method="POST",
-                headers={"Authorization": f"bearer {TOKEN}",
-                         "Content-Type": "application/json"})
+    headers = {"Authorization": f"bearer {TOKEN}",
+               "Content-Type": "application/json"}
+    raw = ""
+    for attempt in range(1, attempts + 1):
+        try:
+            raw = fetch("https://api.github.com/graphql", data=body, method="POST",
+                        headers=headers)
+            break
+        except urllib.error.HTTPError as exc:
+            transient = exc.code >= 500 or exc.code == 429
+            if not transient or attempt == attempts:
+                raise
+            log(f"  ! graphql attempt {attempt}/{attempts}: HTTP {exc.code}, retrying")
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt == attempts:
+                raise
+            log(f"  ! graphql attempt {attempt}/{attempts}: {exc}, retrying")
+        time.sleep(3 * attempt)
     payload = json.loads(raw)
     if payload.get("errors"):
         raise RuntimeError(f"GraphQL: {payload['errors']}")
