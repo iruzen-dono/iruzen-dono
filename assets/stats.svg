@@ -2,14 +2,14 @@
 <rect x="0.5" y="0.5" width="859" height="209" rx="10" fill="#0d1117" stroke="#232c38"/>
 <rect x="0.5" y="0.5" width="3" height="209" rx="1.5" fill="#2f81f7"/>
 <text x="30" y="30" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" font-weight="600" letter-spacing="1.6">GITHUB SIGNAL · ROLLING 12 MONTHS</text>
-<text x="830" y="30" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">project-oracle 1 257  memory-vault 248</text>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.45s" fill="freeze"/><text x="30" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">683</text>
+<text x="830" y="30" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">project-oracle 1 349  memory-vault 254</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.45s" fill="freeze"/><text x="30" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">714</text>
 <text x="30" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#909dab" letter-spacing="1.3">contributions</text>
 <text x="30" y="118" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e">last 12 months</text>
 </g>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.18s" dur="0.45s" fill="freeze"/><text x="303" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">469</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.18s" dur="0.45s" fill="freeze"/><text x="303" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">497</text>
 <text x="303" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#909dab" letter-spacing="1.3">commits</text>
-<text x="303" y="118" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e">9 per week</text>
+<text x="303" y="118" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e">10 per week</text>
 </g>
 <line x1="289" y1="62" x2="289" y2="114" stroke="#1b2430"/>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.24s" dur="0.45s" fill="freeze"/><text x="576" y="86" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">59</text>
@@ -26,10 +26,10 @@
 <text x="303" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e">10 still open</text>
 </g>
 <line x1="289" y1="134" x2="289" y2="186" stroke="#1b2430"/>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.45s" fill="freeze"/><text x="576" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">1 505</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.45s" fill="freeze"/><text x="576" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#e6edf3" font-weight="700" letter-spacing="-1">1 603</text>
 <text x="576" y="176" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#909dab" letter-spacing="1.3">pypi / 30d</text>
 <text x="576" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e">2 packages</text>
 </g>
 <line x1="562" y1="134" x2="562" y2="186" stroke="#1b2430"/>
-<text x="842" y="199" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">updated 2026-12-03</text>
+<text x="842" y="199" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">updated 2026-12-04</text>
 </svg>
