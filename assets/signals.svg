@@ -191,7 +191,7 @@
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.40s" dur="0.45s" fill="freeze"/><text x="504" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e6edf3">PHP</text>
 <text x="608" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#59636e" text-anchor="end">2 repos</text>
-<rect x="624" y="86" width="146" height="9" rx="4.5" fill="#1b2430"/><rect x="624" y="86" width="40.4" height="9" rx="4.5" fill="#4f5d95"/><text x="844" y="95" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">28%</text>
+<rect x="624" y="86" width="146" height="9" rx="4.5" fill="#1b2430"/><rect x="624" y="86" width="40.5" height="9" rx="4.5" fill="#4f5d95"/><text x="844" y="95" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#59636e" text-anchor="end">28%</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.45s" fill="freeze"/><text x="504" y="126" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e6edf3">Python</text>
 <text x="608" y="126" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#59636e" text-anchor="end">4 repos</text>
