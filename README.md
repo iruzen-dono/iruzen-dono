@@ -29,7 +29,7 @@ I design and operate SaaS products end to end — database, API, UI, billing —
 | **LandlordKit** | Rental management: tenant portal, recurring rent collection, lease expiry alerts, analytics | Next.js 16 · Neon · Resend |
 | **TradeQuote** | Quoting for service businesses: line items, configurable VAT, public accept/decline | Next.js 16 · React 19 · Neon |
 | [**XEARN**](https://github.com/iruzen-dono/XEARN) | Pan-African micro-earning platform: 40+ endpoints, 99 automated tests, gamification, admin panel | NestJS 11 · Next.js 15 · Expo |
-| [**Workless**](https://github.com/iruzen-dono/workless) | Self-hosted workflow engine: React Flow builder, DAG execution, webhooks, scheduling | Laravel 11 · Next.js 15 · Redis |
+| [**Workless**](https://github.com/iruzen-dono/workless) | Self-hosted workflow engine v0.4.1: DAG dispatcher with per-step retry, replay from the failed step, 17 step types, 69-route HTTP API, React Flow builder | Laravel 13 · Next.js 16 · PostgreSQL |
 
 Three of them live in private repos — no links on purpose rather than dead ones.
 
@@ -46,12 +46,14 @@ Three of them live in private repos — no links on purpose rather than dead one
 | [**medusajs/medusa**](https://github.com/medusajs/medusa/pull/16006) | `#16006` **merged** — admin: handle deleted stock locations in the order fulfillment section |
 | [**neomjs/neo**](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3Airuzen-dono) | 5 **merged** — curation window for held issues, count published when a batched update closes, button toggle state, Portal transitions, Windows npm preflight (plus 2 in `neo-agent-brain` / `neo-agent-institution`) |
 | [**hermes-browser-extension**](https://github.com/abundantbeing/hermes-browser-extension/pulls?q=is%3Apr+author%3Airuzen-dono) | 7 **merged** — multi-tab context picker, slash commands, DOM chip states, ESLint/Prettier, subagent results, model picker |
-| [**meta/prophet**](https://github.com/facebook/prophet/pull/2784) | `#2784` **merged** — a `cmdstanpy` floor so Windows source builds stop fetching a retired Rtools URL |
-| [**keisary/KeycePass**](https://github.com/keisary/KeycePass/pull/1) | `#1` **merged** — password manager fix |
+| [**dreamcoder**](https://github.com/GoDiao/dreamcoder/pulls?q=is%3Apr+author%3Airuzen-dono) | 5 **merged** — provider stream handling, prompt reminders, read-path fixes in a multi-provider agent workspace (10 more open) |
+| [**docling**](https://github.com/docling-project/docling/pull/5652) | `#5652` **merged** — load `.docm`, `.dotx` and `.dotm` instead of failing before extraction |
+| [**meta/prophet**](https://github.com/facebook/prophet/pull/2784) · [**keisary/KeycePass**](https://github.com/keisary/KeycePass/pull/1) | 1 **merged** each — a `cmdstanpy` floor for Windows source builds; a password-manager fix |
+| [**agno**](https://github.com/agno-agi/agno/pulls?q=is%3Apr+author%3Airuzen-dono) | 8 open — cumulative streaming usage on OpenAI-compatible models, re-embedding, chunk metadata, tool-call ordering |
 | [**NVIDIA/auto-ontology**](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3Airuzen-dono) | 2 open — dotted and East Asian year-first dates, synonym tokenisation that keeps whole-word boundaries in any script |
 | [**traceloop/openllmetry**](https://github.com/traceloop/openllmetry/pulls?q=is%3Apr+author%3Airuzen-dono) · [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Airuzen-dono) | open — 3 in openllmetry (per-stream Cohere defaults, provider version bounds, Weaviate `fetch_object_by_id`), 2 in kana-dojo (a render-phase ref write, an object deduplicator) |
 
-Also PRs in **docling**, **dreamcoder** and **awesome-context-engineering**.
+Also PRs in **llama-index**, **pydantic** and **awesome-context-engineering**.
 
 ---
 
