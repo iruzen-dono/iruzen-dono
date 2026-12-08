@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg?v=202612071520" alt="jules zhou — full-stack developer, AI agent tooling" width="860" />
+  <img src="assets/header.svg?v=202612081529" alt="jules zhou — full-stack developer, AI agent tooling" width="860" />
 </div>
 
 **Full-stack developer and indie hacker** in Lomé, Togo — final year of a BSc in Artificial Intelligence & Big Data, open to international remote work.
@@ -38,7 +38,7 @@ Three of them live in private repos — no links on purpose rather than dead one
 ### Open source
 
 <!-- oss-counts:start -->
-81 pull requests to **23 external repositories, 25 merged in 10** (7 hermes-browser-extension, 6 dreamcoder, 5 neo.mjs, 1 each docling / KeycePass / Medusa / Meta Prophet / neo.mjs (agent-brain) / neo.mjs (institution) / NVIDIA) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
+82 pull requests to **23 external repositories, 25 merged in 10** (7 hermes-browser-extension, 6 dreamcoder, 5 neo.mjs, 1 each docling / KeycePass / Medusa / Meta Prophet / neo.mjs (agent-brain) / neo.mjs (institution) / NVIDIA) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
 <!-- oss-counts:end -->
 
 | Repository | Contributions |
@@ -59,13 +59,13 @@ Also PRs in **llama-index**, **pydantic** and **awesome-context-engineering**.
 
 ### GitHub
 
-<img src="assets/stats.svg?v=202612071520" alt="Twelve-month contributions, commits, merged PRs, repositories, external PRs and PyPI downloads" width="860" />
+<img src="assets/stats.svg?v=202612081529" alt="Twelve-month contributions, commits, merged PRs, repositories, external PRs and PyPI downloads" width="860" />
 
-<img src="assets/activity.svg?v=202612071520" alt="Weekly contributions over 53 weeks with current and longest streaks" width="860" />
+<img src="assets/activity.svg?v=202612081529" alt="Weekly contributions over 53 weeks with current and longest streaks" width="860" />
 
-<img src="assets/heatmap.svg?v=202612071520" alt="Contribution calendar for the last twelve months" width="860" />
+<img src="assets/heatmap.svg?v=202612081529" alt="Contribution calendar for the last twelve months" width="860" />
 
-<img src="assets/signals.svg?v=202612071520" alt="Commits by weekday and hour, and language split by bytes" width="860" />
+<img src="assets/signals.svg?v=202612081529" alt="Commits by weekday and hour, and language split by bytes" width="860" />
 
 <sub>Every card is generated from the GitHub and PyPI APIs by [`scripts/readme_cards.py`](scripts/readme_cards.py) and committed as SVG by a daily workflow — no third-party widget, no hosted badge service that can disappear.</sub>
 
