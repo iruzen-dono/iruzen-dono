@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-14T18:54:47Z",
+  "username": "iruzen-dono",
+  "prs": {
+    "all": 163,
+    "merged": 95,
+    "external": 90,
+    "external_merged": 27,
+    "external_open": 19,
+    "external_repos": 25,
+    "merged_external_repos": 10
+  },
+  "merged_by_repo": {
+    "GoDiao/dreamcoder": 8,
+    "abundantbeing/hermes-browser-extension": 7,
+    "neomjs/neo": 5,
+    "NVIDIA/auto-ontology": 1,
+    "docling-project/docling": 1,
+    "keisary/KeycePass": 1,
+    "medusajs/medusa": 1,
+    "meta/prophet": 1,
+    "neomjs/neo-agent-brain": 1,
+    "neomjs/neo-agent-institution": 1
+  },
+  "queue_by_repo": {
+    "GoDiao/dreamcoder": 14,
+    "aio-libs/aiohttp": 2,
+    "NVIDIA/auto-ontology": 1,
+    "agno-agi/agno": 1,
+    "lingdojo/kana-dojo": 1
+  },
+  "profile": {
+    "followers": 12,
+    "repos": 16,
+    "stars": 13,
+    "contributions": 957
+  }
+}

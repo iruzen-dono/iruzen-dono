@@ -232,9 +232,13 @@ def collect() -> dict:
         }
       }
       merged: search(query: "author:USERNAME type:pr is:merged", type: ISSUE, first: 1) { issueCount }
+      allPr: search(query: "author:USERNAME type:pr", type: ISSUE, first: 1) { issueCount }
       mergedExternal: search(query: "author:USERNAME type:pr is:merged -user:USERNAME", type: ISSUE, first: 1) { issueCount }
       externalPrs: search(query: "author:USERNAME type:pr -user:USERNAME", type: ISSUE, first: 1) { issueCount }
       externalOpen: search(query: "author:USERNAME type:pr -user:USERNAME is:open", type: ISSUE, first: 1) { issueCount }
+      externalQueue: search(query: "author:USERNAME type:pr -user:USERNAME is:open", type: ISSUE, first: 100) {
+        nodes { ... on PullRequest { repository { nameWithOwner } } }
+      }
       externalRepos: search(query: "author:USERNAME type:pr -user:USERNAME", type: ISSUE, first: 100) {
         nodes { ... on PullRequest { repository { nameWithOwner } } }
       }
@@ -273,6 +277,9 @@ def collect() -> dict:
                               for node in merged_nodes})
     merged_by_repo = Counter(node["repository"]["nameWithOwner"]
                              for node in merged_nodes)
+    queue_by_repo = Counter(node["repository"]["nameWithOwner"]
+                            for node in data["externalQueue"]["nodes"]
+                            if node and node.get("repository"))
     if len(merged_nodes) == 100:
         log("  ! merged external PR list hit the 100-node cap; the per-repo split "
             "may be truncated")
@@ -298,12 +305,14 @@ def collect() -> dict:
         "issues": cal["totalIssueContributions"],
         "reviews": cal["totalPullRequestReviewContributions"],
         "merged": data["merged"]["issueCount"],
+        "all_pr": data["allPr"]["issueCount"],
         "merged_external": data["mergedExternal"]["issueCount"],
         "external_prs": data["externalPrs"]["issueCount"],
         "external_open": data["externalOpen"]["issueCount"],
         "upstream_repos": upstream,
         "merged_upstream_repos": merged_upstream,
         "merged_by_repo": merged_by_repo,
+        "queue_by_repo": queue_by_repo,
         "downloads": dl["downloads"],
         "per_package": dl["per_package"],
         "languages": languages,
@@ -807,6 +816,48 @@ def rewrite_counts(d: dict) -> bool:
     return False
 
 
+STATS = ASSETS / "stats.json"
+
+
+def write_stats(d: dict) -> bool:
+    """Publish the measured numbers for other surfaces (portfolio, CV).
+
+    Same `collect()` pass as the README block, so the profile, /profil and the
+    PDF cannot disagree: one computation, one file, three readers.
+    """
+    if not d["external_prs"] or not d["merged_external"]:
+        log("  ! open-source counts came back empty, keeping the previous stats.json")
+        return False
+    payload = {
+        "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "username": USER,
+        "prs": {
+            "all": d["all_pr"],
+            "merged": d["merged"],
+            "external": d["external_prs"],
+            "external_merged": d["merged_external"],
+            "external_open": d["external_open"],
+            "external_repos": len(d["upstream_repos"]),
+            "merged_external_repos": len(d["merged_upstream_repos"]),
+        },
+        "merged_by_repo": dict(sorted(d["merged_by_repo"].items(),
+                                      key=lambda kv: (-kv[1], kv[0]))),
+        "queue_by_repo": dict(sorted(d["queue_by_repo"].items(),
+                                     key=lambda kv: (-kv[1], kv[0]))),
+        "profile": {
+            "followers": d["followers"],
+            "repos": d["repo_count"],
+            "stars": d["stars"],
+            "contributions": d["contributions"],
+        },
+    }
+    text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    if STATS.exists() and STATS.read_text(encoding="utf-8") == text:
+        return False
+    STATS.write_text(text, encoding="utf-8", newline="\n")
+    return True
+
+
 def bump_cache_buster(version: str) -> bool:
     if not README.exists():
         return False
@@ -852,9 +903,11 @@ def main() -> int:
     version = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
     bumped = bump_cache_buster(version)
     counted = rewrite_counts(data)
+    stats = write_stats(data)
     log(f"wrote {', '.join(written) or 'nothing'}; cache buster {version} "
         f"{'applied' if bumped else 'unchanged'}; "
-        f"open-source counts {'updated' if counted else 'unchanged'}")
+        f"open-source counts {'updated' if counted else 'unchanged'}; "
+        f"stats.json {'updated' if stats else 'unchanged'}")
     print(f"SUMMARY {data['contributions']} contributions | {data['commits']} commits "
           f"| {data['merged']} merged ({data['merged_external']} upstream of "
           f"{data['external_prs']} external PRs) | {data['repo_count']} repos | "
