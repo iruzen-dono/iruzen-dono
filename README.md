@@ -4,7 +4,7 @@
 
 **Full-stack developer and indie hacker** in Lomé, Togo — final year of a BSc in Artificial Intelligence & Big Data, open to international remote work.
 
-I design and operate SaaS products end to end — database, API, UI, billing — and build open-source tooling for AI agents in Python. Most of that tooling sits on the unglamorous half of agent reliability: hand the model the right context, then fail the build the moment that context stops being true.
+I build software end to end — database, API, UI — and open-source tooling for AI agents in Python. Most of that tooling sits on the unglamorous half of agent reliability: hand the model the right context, then fail the build the moment that context stops being true.
 
 **Looking for an internship.** The one-page version of this profile, written for a non-technical reader, is at [**/profil**](https://portfolio-terminal-lake.vercel.app/profil) — [CV in French](https://portfolio-terminal-lake.vercel.app/resume.pdf), [CV in English](https://portfolio-terminal-lake.vercel.app/resume-en.pdf), one A4 page each.
 
@@ -21,17 +21,13 @@ I design and operate SaaS products end to end — database, API, UI, billing —
 | [**deckhand**](https://github.com/iruzen-dono/deckhand) | Slides for coding agents: editorial HTML layouts in, PDF and PNG out, one CSS file, zero dependencies. | [demo](https://iruzen-dono.github.io/deckhand/) |
 | [**portfolio-terminal**](https://github.com/iruzen-dono/portfolio-terminal) | A portfolio that is not a dashboard template — 30+ commands, virtual filesystem, fr/en. | [live](https://portfolio-terminal-lake.vercel.app) |
 
-### SaaS built
+### Products you can open
 
 | Product | What ships | Stack |
 | :--- | :--- | :--- |
-| **Quotask** | Quoting and invoicing: PDF generation, proposal templates, e-signature, Lemon Squeezy billing | Next.js 16 · Drizzle · Neon |
-| **LandlordKit** | Rental management: tenant portal, recurring rent collection, lease expiry alerts, analytics | Next.js 16 · Neon · Resend |
-| **TradeQuote** | Quoting for service businesses: line items, configurable VAT, public accept/decline | Next.js 16 · React 19 · Neon |
 | [**XEARN**](https://github.com/iruzen-dono/XEARN) | Pan-African micro-earning platform: 40+ endpoints, 99 automated tests, gamification, admin panel | NestJS 11 · Next.js 15 · Expo |
-| [**Workless**](https://github.com/iruzen-dono/workless) | Self-hosted workflow engine v0.14.0: every run records which step failed, with which input, and retries from it — 22 step types, 72-route HTTP API, failure alerts, rotatable API keys, React Flow builder | Laravel 13 · Next.js 16 · PostgreSQL |
 
-Three of them live in private repos — no links on purpose rather than dead ones.
+Three earlier SaaS products — freelance quoting with e-signature, rental management, trade quoting — were built end to end. Their code is private, so there is no link here rather than a dead one.
 
 ---
 
@@ -72,7 +68,7 @@ Three of them live in private repos — no links on purpose rather than dead one
 
 ### Background
 
-**Experience** — independent since `2024-11`: five products designed and built end to end. Open-source contributor since `2025-06`.
+**Experience** — independent since `2024-11`: product and tool work designed and built end to end — web applications, a self-hosted engine, open-source packages on PyPI and GitHub. Open-source contributor since `2025-06`.
 
 **Education** — BSc Artificial Intelligence & Big Data, Ascencia Keyce Togo (2026 → present) · two-year Computer Science & Software Engineering programme, Collège de Paris Supérieur (2023 → 2025) · Baccalauréat série C, mathematics & physics (2023).
 
