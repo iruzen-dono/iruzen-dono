@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T18:54:47Z",
+  "generated_at": "2026-12-14T19:03:57Z",
   "username": "iruzen-dono",
   "prs": {
-    "all": 163,
-    "merged": 95,
+    "all": 161,
+    "merged": 93,
     "external": 90,
     "external_merged": 27,
     "external_open": 19,
@@ -31,8 +31,8 @@
   },
   "profile": {
     "followers": 12,
-    "repos": 16,
+    "repos": 12,
     "stars": 13,
-    "contributions": 957
+    "contributions": 959
   }
 }
