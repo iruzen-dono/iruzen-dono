@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T04:02:05Z",
+  "generated_at": "2026-12-16T15:23:43Z",
   "username": "iruzen-dono",
   "prs": {
-    "all": 165,
-    "merged": 102,
-    "external": 94,
+    "all": 179,
+    "merged": 111,
+    "external": 98,
     "external_merged": 36,
-    "external_open": 11,
-    "external_repos": 25,
+    "external_open": 14,
+    "external_repos": 28,
     "merged_external_repos": 10
   },
   "merged_by_repo": {
@@ -26,12 +26,15 @@
     "GoDiao/dreamcoder": 7,
     "aio-libs/aiohttp": 2,
     "agno-agi/agno": 1,
-    "lingdojo/kana-dojo": 1
+    "clash-verge-rev/clash-verge-rev": 1,
+    "github/spec-kit": 1,
+    "lingdojo/kana-dojo": 1,
+    "n8n-io/n8n": 1
   },
   "profile": {
     "followers": 12,
     "repos": 12,
     "stars": 13,
-    "contributions": 989
+    "contributions": 1024
   }
 }
