@@ -40,12 +40,12 @@ Three earlier SaaS products — freelance quoting with e-signature, rental manag
 | Repository | Contributions |
 | :--- | :--- |
 | [**medusajs/medusa**](https://github.com/medusajs/medusa/pull/16006) | `#16006` **merged** — admin: handle deleted stock locations in the order fulfillment section |
-| [**neomjs/neo**](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3Airuzen-dono) | 5 **merged** — curation window for held issues, count published when a batched update closes, button toggle state, Portal transitions, Windows npm preflight (plus 2 in `neo-agent-brain` / `neo-agent-institution`) |
+| [**neomjs/neo**](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3Airuzen-dono) | 7 **merged** — curation window for held issues, count published when a batched update closes, button toggle state, Portal transitions, Windows npm preflight, markdown link parentheses, `Collection.shift()` return (plus 2 in `neo-agent-brain` / `neo-agent-institution`) |
 | [**hermes-browser-extension**](https://github.com/abundantbeing/hermes-browser-extension/pulls?q=is%3Apr+author%3Airuzen-dono) | 7 **merged** — multi-tab context picker, slash commands, DOM chip states, ESLint/Prettier, subagent results, model picker |
-| [**dreamcoder**](https://github.com/GoDiao/dreamcoder/pulls?q=is%3Apr+author%3Airuzen-dono) | 8 **merged** — provider stream handling, prompt reminders, read-path fixes in a multi-provider agent workspace (14 more open) |
+| [**dreamcoder**](https://github.com/GoDiao/dreamcoder/pulls?q=is%3Apr+author%3Airuzen-dono) | 15 **merged** — prompt hygiene (nested reminders, background-task notices, tool names), tool-result summarisation, compaction git status, resume transcripts, provider stream handling (7 more open) |
 | [**docling**](https://github.com/docling-project/docling/pull/5652) | `#5652` **merged** — load `.docm`, `.dotx` and `.dotm` instead of failing before extraction |
 | [**meta/prophet**](https://github.com/facebook/prophet/pull/2784) · [**keisary/KeycePass**](https://github.com/keisary/KeycePass/pull/1) | 1 **merged** each — a `cmdstanpy` floor for Windows source builds; a password-manager fix |
-| [**NVIDIA/auto-ontology**](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 **merged** (synonym tokenisation that keeps whole-word boundaries in any script) · 1 open (dotted and East Asian year-first dates) |
+| [**NVIDIA/auto-ontology**](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 **merged** (synonym tokenisation that keeps whole-word boundaries in any script) |
 | [**aiohttp**](https://github.com/aio-libs/aiohttp/pulls?q=is%3Apr+author%3Airuzen-dono) | 2 open — keep `pathlib.Path` subclasses in `web.FileResponse`; enforce `client_max_size` on the whole multipart body, not only per part |
 | [**agno**](https://github.com/agno-agi/agno/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 open — cumulative streaming usage on OpenAI-compatible models |
 | [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 open — stop writing refs during render in the Blitz and action bar |
