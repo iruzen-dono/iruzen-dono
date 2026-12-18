@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T10:57:39Z",
+  "generated_at": "2026-12-18T10:33:15Z",
   "username": "iruzen-dono",
   "prs": {
-    "all": 181,
-    "merged": 112,
-    "external": 100,
-    "external_merged": 37,
-    "external_open": 15,
-    "external_repos": 30,
-    "merged_external_repos": 10
+    "all": 186,
+    "merged": 118,
+    "external": 101,
+    "external_merged": 39,
+    "external_open": 13,
+    "external_repos": 29,
+    "merged_external_repos": 11
   },
   "merged_by_repo": {
-    "GoDiao/dreamcoder": 16,
+    "GoDiao/dreamcoder": 17,
     "abundantbeing/hermes-browser-extension": 7,
     "neomjs/neo": 7,
     "NVIDIA/auto-ontology": 1,
@@ -19,17 +19,17 @@
     "keisary/KeycePass": 1,
     "medusajs/medusa": 1,
     "meta/prophet": 1,
+    "mrdoob/three.js": 1,
     "neomjs/neo-agent-brain": 1,
     "neomjs/neo-agent-institution": 1
   },
   "queue_by_repo": {
-    "GoDiao/dreamcoder": 6,
+    "GoDiao/dreamcoder": 5,
     "aio-libs/aiohttp": 2,
     "agno-agi/agno": 1,
     "clash-verge-rev/clash-verge-rev": 1,
     "github/spec-kit": 1,
-    "lingdojo/kana-dojo": 1,
-    "mrdoob/three.js": 1,
+    "langgenius/dify": 1,
     "n8n-io/n8n": 1,
     "tt-a1i/archify": 1
   },
@@ -37,6 +37,6 @@
     "followers": 12,
     "repos": 12,
     "stars": 13,
-    "contributions": 1045
+    "contributions": 1066
   }
 }
