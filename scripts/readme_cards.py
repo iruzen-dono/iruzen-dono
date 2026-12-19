@@ -113,6 +113,30 @@ def gh_graphql(query: str, attempts: int = 3) -> dict:
     return payload["data"]
 
 
+def gh_search_nodes(search_query: str) -> list[dict]:
+    """Every PR node matching a search, paginated past the 100-node page cap.
+
+    `search(...) first: 100` silently truncates once an author passes 100
+    results: the external-repo total dropped from 33 to 29 that way. Follow
+    the cursor instead of trusting one page.
+    """
+    nodes: list[dict] = []
+    cursor = None
+    while True:
+        after = f", after: {json.dumps(cursor)}" if cursor else ""
+        query = (
+            "query { search(query: " + json.dumps(search_query) +
+            ", type: ISSUE, first: 100" + after + ") {"
+            " pageInfo { hasNextPage endCursor }"
+            " nodes { ... on PullRequest { repository { nameWithOwner } } } } }"
+        )
+        data = gh_graphql(query)["search"]
+        nodes.extend(n for n in data["nodes"] if n and n.get("repository"))
+        if not data["pageInfo"]["hasNextPage"]:
+            return nodes
+        cursor = data["pageInfo"]["endCursor"]
+
+
 # ---------------------------------------------------------------- data
 
 def pypi_downloads() -> dict:
@@ -236,15 +260,6 @@ def collect() -> dict:
       mergedExternal: search(query: "author:USERNAME type:pr is:merged -user:USERNAME", type: ISSUE, first: 1) { issueCount }
       externalPrs: search(query: "author:USERNAME type:pr -user:USERNAME", type: ISSUE, first: 1) { issueCount }
       externalOpen: search(query: "author:USERNAME type:pr -user:USERNAME is:open", type: ISSUE, first: 1) { issueCount }
-      externalQueue: search(query: "author:USERNAME type:pr -user:USERNAME is:open", type: ISSUE, first: 100) {
-        nodes { ... on PullRequest { repository { nameWithOwner } } }
-      }
-      externalRepos: search(query: "author:USERNAME type:pr -user:USERNAME", type: ISSUE, first: 100) {
-        nodes { ... on PullRequest { repository { nameWithOwner } } }
-      }
-      mergedExternalRepos: search(query: "author:USERNAME type:pr is:merged -user:USERNAME", type: ISSUE, first: 100) {
-        nodes { ... on PullRequest { repository { nameWithOwner } } }
-      }
     }
     """.replace("USERNAME", USER)
 
@@ -268,21 +283,18 @@ def collect() -> dict:
             log(f"  ! languages {repo['name']}: {exc}")
 
     upstream = sorted({node["repository"]["nameWithOwner"]
-                       for node in data["externalRepos"]["nodes"]
-                       if node and node.get("repository")})
+                       for node in gh_search_nodes(
+                           f"author:{USER} type:pr -user:{USER}")})
 
-    merged_nodes = [node for node in data["mergedExternalRepos"]["nodes"]
-                    if node and node.get("repository")]
+    merged_nodes = gh_search_nodes(
+        f"author:{USER} type:pr is:merged -user:{USER}")
     merged_upstream = sorted({node["repository"]["nameWithOwner"]
                               for node in merged_nodes})
     merged_by_repo = Counter(node["repository"]["nameWithOwner"]
                              for node in merged_nodes)
     queue_by_repo = Counter(node["repository"]["nameWithOwner"]
-                            for node in data["externalQueue"]["nodes"]
-                            if node and node.get("repository"))
-    if len(merged_nodes) == 100:
-        log("  ! merged external PR list hit the 100-node cap; the per-repo split "
-            "may be truncated")
+                            for node in gh_search_nodes(
+                                f"author:{USER} type:pr -user:{USER} is:open"))
 
     cal = user["contributionsCollection"]
     days = [d for week in cal["contributionCalendar"]["weeks"]

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg?v=202612181033" alt="jules zhou — full-stack developer, AI agent tooling" width="860" />
+  <img src="assets/header.svg?v=202612190420" alt="jules zhou — full-stack developer, AI agent tooling" width="860" />
 </div>
 
 **Full-stack developer and indie hacker** in Lomé, Togo — final year of a BSc in Artificial Intelligence & Big Data, open to international remote work.
@@ -34,7 +34,7 @@ Three earlier SaaS products — freelance quoting with e-signature, rental manag
 ### Open source
 
 <!-- oss-counts:start -->
-101 pull requests to **29 external repositories, 39 merged in 11** (17 dreamcoder, 7 hermes-browser-extension, 7 neo.mjs, 1 each docling / KeycePass / Medusa / Meta Prophet / neo.mjs (agent-brain) / neo.mjs (institution) / NVIDIA / three.js) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
+105 pull requests to **33 external repositories, 39 merged in 11** (17 dreamcoder, 7 hermes-browser-extension, 7 neo.mjs, 1 each docling / KeycePass / Medusa / Meta Prophet / neo.mjs (agent-brain) / neo.mjs (institution) / NVIDIA / three.js) — targeted fixes in codebases I had no prior familiarity with: read the file, find the actual cause, send the smallest patch that holds.
 <!-- oss-counts:end -->
 
 | Repository | Contributions |
@@ -42,25 +42,26 @@ Three earlier SaaS products — freelance quoting with e-signature, rental manag
 | [**medusajs/medusa**](https://github.com/medusajs/medusa/pull/16006) | `#16006` **merged** — admin: handle deleted stock locations in the order fulfillment section |
 | [**neomjs/neo**](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3Airuzen-dono) | 7 **merged** — curation window for held issues, count published when a batched update closes, button toggle state, Portal transitions, Windows npm preflight, markdown link parentheses, `Collection.shift()` return (plus 2 in `neo-agent-brain` / `neo-agent-institution`) |
 | [**hermes-browser-extension**](https://github.com/abundantbeing/hermes-browser-extension/pulls?q=is%3Apr+author%3Airuzen-dono) | 7 **merged** — multi-tab context picker, slash commands, DOM chip states, ESLint/Prettier, subagent results, model picker |
-| [**dreamcoder**](https://github.com/GoDiao/dreamcoder/pulls?q=is%3Apr+author%3Airuzen-dono) | 15 **merged** — prompt hygiene (nested reminders, background-task notices, tool names), tool-result summarisation, compaction git status, resume transcripts, provider stream handling (7 more open) |
+| [**dreamcoder**](https://github.com/GoDiao/dreamcoder/pulls?q=is%3Apr+author%3Airuzen-dono) | 17 **merged** — prompt hygiene (nested reminders, background-task notices, tool names), tool-result summarisation, compaction git status, resume transcripts, provider stream handling (4 more open) |
 | [**docling**](https://github.com/docling-project/docling/pull/5652) | `#5652` **merged** — load `.docm`, `.dotx` and `.dotm` instead of failing before extraction |
 | [**meta/prophet**](https://github.com/facebook/prophet/pull/2784) · [**keisary/KeycePass**](https://github.com/keisary/KeycePass/pull/1) | 1 **merged** each — a `cmdstanpy` floor for Windows source builds; a password-manager fix |
 | [**NVIDIA/auto-ontology**](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 **merged** (synonym tokenisation that keeps whole-word boundaries in any script) |
+| [**three.js**](https://github.com/mrdoob/three.js/pull/36013) | `#36013` **merged** — NodeBuilder: fix struct member type lookup across shader stages |
 | [**aiohttp**](https://github.com/aio-libs/aiohttp/pulls?q=is%3Apr+author%3Airuzen-dono) | 2 open — keep `pathlib.Path` subclasses in `web.FileResponse`; enforce `client_max_size` on the whole multipart body, not only per part |
 | [**agno**](https://github.com/agno-agi/agno/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 open — cumulative streaming usage on OpenAI-compatible models |
-| [**lingdojo/kana-dojo**](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Airuzen-dono) | 1 open — stop writing refs during render in the Blitz and action bar |
+| one open each in [**excalidraw**](https://github.com/excalidraw/excalidraw/pull/13113) · [**n8n**](https://github.com/n8n-io/n8n/pull/47817) · [**dify**](https://github.com/langgenius/dify/pull/48790) · [**mealie**](https://github.com/mealie-recipes/mealie/pull/9519) · [**karakeep**](https://github.com/karakeep-app/karakeep/pull/3567) · [**spec-kit**](https://github.com/github/spec-kit/pull/5873) · [**clash-verge-rev**](https://github.com/clash-verge-rev/clash-verge-rev/pull/8958) · [**archify**](https://github.com/tt-a1i/archify/pull/1856) | grouped-arrow label coords, timezone-less table dates, untyped tool bodies, mobile ingredient selection, DNS vs feed timeout, PowerShell agent-context discovery, latency cache, architecture route straightening |
 
 ---
 
 ### GitHub
 
-<img src="assets/stats.svg?v=202612181033" alt="Twelve-month contributions, commits, merged PRs, repositories, external PRs and PyPI downloads" width="860" />
+<img src="assets/stats.svg?v=202612190420" alt="Twelve-month contributions, commits, merged PRs, repositories, external PRs and PyPI downloads" width="860" />
 
-<img src="assets/activity.svg?v=202612181033" alt="Weekly contributions over 53 weeks with current and longest streaks" width="860" />
+<img src="assets/activity.svg?v=202612190420" alt="Weekly contributions over 53 weeks with current and longest streaks" width="860" />
 
-<img src="assets/heatmap.svg?v=202612181033" alt="Contribution calendar for the last twelve months" width="860" />
+<img src="assets/heatmap.svg?v=202612190420" alt="Contribution calendar for the last twelve months" width="860" />
 
-<img src="assets/signals.svg?v=202612181033" alt="Commits by weekday and hour, and language split by bytes" width="860" />
+<img src="assets/signals.svg?v=202612190420" alt="Commits by weekday and hour, and language split by bytes" width="860" />
 
 <sub>Every card is generated from the GitHub and PyPI APIs by [`scripts/readme_cards.py`](scripts/readme_cards.py) and committed as SVG by a daily workflow — no third-party widget, no hosted badge service that can disappear.</sub>
 
