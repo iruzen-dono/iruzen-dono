@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T10:58:44Z",
+  "generated_at": "2026-12-27T11:09:57Z",
   "username": "iruzen-dono",
   "prs": {
-    "all": 219,
+    "all": 222,
     "merged": 133,
-    "external": 120,
+    "external": 123,
     "external_merged": 41,
-    "external_open": 23,
+    "external_open": 26,
     "external_repos": 41,
     "merged_external_repos": 12
   },
@@ -25,12 +25,12 @@
     "tt-a1i/archify": 1
   },
   "queue_by_repo": {
+    "NousResearch/hermes-agent": 4,
+    "Dokploy/dokploy": 3,
     "GoDiao/dreamcoder": 3,
-    "NousResearch/hermes-agent": 3,
-    "Dokploy/dokploy": 2,
+    "jellyfin/jellyfin": 3,
     "aio-libs/aiohttp": 2,
     "github/spec-kit": 2,
-    "jellyfin/jellyfin": 2,
     "langflow-ai/langflow": 2,
     "agno-agi/agno": 1,
     "appwrite/appwrite": 1,
@@ -44,6 +44,6 @@
     "followers": 12,
     "repos": 12,
     "stars": 13,
-    "contributions": 1289
+    "contributions": 1300
   }
 }
