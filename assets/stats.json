@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T13:05:36Z",
+  "generated_at": "2026-12-29T12:32:28Z",
   "username": "iruzen-dono",
   "prs": {
     "all": 222,
-    "merged": 133,
+    "merged": 134,
     "external": 123,
-    "external_merged": 41,
-    "external_open": 26,
+    "external_merged": 42,
+    "external_open": 25,
     "external_repos": 41,
-    "merged_external_repos": 12
+    "merged_external_repos": 13
   },
   "merged_by_repo": {
     "GoDiao/dreamcoder": 18,
@@ -17,6 +17,7 @@
     "NVIDIA/auto-ontology": 1,
     "docling-project/docling": 1,
     "keisary/KeycePass": 1,
+    "mealie-recipes/mealie": 1,
     "medusajs/medusa": 1,
     "meta/prophet": 1,
     "mrdoob/three.js": 1,
@@ -37,13 +38,12 @@
     "clash-verge-rev/clash-verge-rev": 1,
     "excalidraw/excalidraw": 1,
     "hoppscotch/hoppscotch": 1,
-    "langgenius/dify": 1,
-    "mealie-recipes/mealie": 1
+    "langgenius/dify": 1
   },
   "profile": {
     "followers": 12,
     "repos": 12,
     "stars": 13,
-    "contributions": 1309
+    "contributions": 1310
   }
 }
