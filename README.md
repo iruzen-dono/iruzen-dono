@@ -26,12 +26,6 @@ I build software end to end — database, API, UI — and open-source tooling fo
 | [**deckhand**](https://github.com/iruzen-dono/deckhand) | Slides for coding agents: editorial HTML layouts in, PDF and PNG out, one CSS file, zero dependencies. | [demo](https://iruzen-dono.github.io/deckhand/) |
 | [**portfolio-terminal**](https://github.com/iruzen-dono/portfolio-terminal) | A portfolio that is not a dashboard template — 30+ commands, virtual filesystem, fr/en. | [live](https://portfolio-terminal-lake.vercel.app) |
 
-### Products you can open
-
-| Product | What ships | Stack |
-| :--- | :--- | :--- |
-| [**XEARN**](https://github.com/iruzen-dono/XEARN) | Pan-African micro-earning platform: 40+ endpoints, 99 automated tests, gamification, admin panel | NestJS 11 · Next.js 15 · Expo |
-
 Three earlier SaaS products — freelance quoting with e-signature, rental management, trade quoting — were built end to end. Their code is private, so there is no link here rather than a dead one.
 
 ---
